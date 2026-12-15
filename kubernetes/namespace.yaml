@@ -3,4 +3,4 @@ kind: Namespace
 metadata:
   name: nodejs-app
   labels:
-    app: nodejs-app
+    app: nodejs-app 
